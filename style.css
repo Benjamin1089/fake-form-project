@@ -15,3 +15,28 @@
     font-style: normal;
     font-display: swap;
 }
+
+.page {
+    display: flex;
+}
+
+.sidebar {
+    background-image: url("halie-west-25xggax4bSA-unsplash.jpg");
+    width: 40vw;
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.credit {
+    color: white;
+}
+
+.brand {
+    margin-top: 20vh;
+    background-color: rgb(0, 0, 0, .35);
+    align-self: stretch;
+}
