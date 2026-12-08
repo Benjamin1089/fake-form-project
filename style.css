@@ -39,4 +39,19 @@
     margin-top: 20vh;
     background-color: rgb(0, 0, 0, .35);
     align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.figurehead {
+    height: 15vh;
+    width: auto;
+}
+
+.figurename {
+    font-family: 'Norse', Times;
+    font-size: 15vh;
+    margin-top: 0vh;
+    margin-bottom: 0vh;
 }
