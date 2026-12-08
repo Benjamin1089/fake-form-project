@@ -113,9 +113,17 @@
 }
 
 input {
-    border: none;
+    border-color: #E5E7EB;
     height: 4vh;
     margin-top: 1vh;
+}
+
+input:invalid {
+    border-color: red;
+}
+
+input:focus {
+    background-color: rgb(0, 0, 245, .50);
 }
 
 .signup {
