@@ -58,9 +58,29 @@
 
 .main {
     margin: 32px;
+    font-family: sans-serif;
 }
 
 .detail {
     display: flex;
     flex-direction: column;
+}
+
+.main > p:not(.login) {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.login {
+    font-size: 24;
+}
+
+.login > a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.act {
+    margin-top: 10vh;
 }
