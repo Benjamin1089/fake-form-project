@@ -22,8 +22,8 @@
 
 .sidebar {
     background-image: url("halie-west-25xggax4bSA-unsplash.jpg");
-    width: 40vw;
-    height: 100vh;
+    width: min(40vw, 640px);
+    height: min(100vh, 959px);
     color: white;
     display: flex;
     flex-direction: column;
