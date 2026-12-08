@@ -97,4 +97,28 @@
     border-radius: 8px;
     margin-top: 10vh;
     margin-bottom: 5vh;
+    width: 256px;
+}
+
+.detail {
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    margin-left: 4vh;
+    margin-right: 4vh;
+    width: min(50vh, 72ch);
+}
+
+.row {
+    display: flex;
+}
+
+input {
+    border: none;
+    height: 4vh;
+    margin-top: 1vh;
+}
+
+.signup {
+    display: flex;
+    flex-direction: column;
 }
