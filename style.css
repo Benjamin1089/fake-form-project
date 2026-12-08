@@ -55,3 +55,12 @@
     margin-top: 0vh;
     margin-bottom: 0vh;
 }
+
+.main {
+    margin: 32px;
+}
+
+.detail {
+    display: flex;
+    flex-direction: column;
+}
